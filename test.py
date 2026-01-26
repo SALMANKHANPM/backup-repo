@@ -1,0 +1,4 @@
+print("\u0bbe\u0ba4\u0bbe\u0bb0\u0ba3")
+print("\u00e5rs")
+print("\u043d\u0430\u0440\u043e")
+print("\u0c17\u0c4d\u0c30\u0c3e")
