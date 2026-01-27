@@ -1,0 +1,740 @@
+{
+    "English": [
+        {
+            "tokenizer": "Llama3",
+            "fertility": 1.442544688954151,
+            "pcw": 0.3032009762508214
+        },
+        {
+            "tokenizer": "Gemma3",
+            "fertility": 1.3835002883158332,
+            "pcw": 0.24071019565246543
+        },
+        {
+            "tokenizer": "Mistral (S)",
+            "fertility": 1.5548135334111115,
+            "pcw": 0.34921081921926755
+        },
+        {
+            "tokenizer": "Qwen3",
+            "fertility": 1.5087768703651554,
+            "pcw": 0.30966461493073716
+        },
+        {
+            "tokenizer": "Sarvam 1",
+            "fertility": 1.6230438105966127,
+            "pcw": 0.3049040511727079
+        },
+        {
+            "tokenizer": "sarvam-m",
+            "fertility": 1.5548135334111115,
+            "pcw": 0.34921081921926755
+        },
+        {
+            "tokenizer": "SmolLM2",
+            "fertility": 1.5577503318984591,
+            "pcw": 0.33443295651124433
+        },
+        {
+            "tokenizer": "Llama3",
+            "fertility": 1.442544688954151,
+            "pcw": 0.3032009762508214
+        },
+        {
+            "tokenizer": "Telugu-Llama2",
+            "fertility": 1.5049013691649569,
+            "pcw": 0.268160544983975
+        },
+        {
+            "tokenizer": "AYA",
+            "fertility": 1.3701707097933513,
+            "pcw": 0.23672741414222687
+        },
+        {
+            "tokenizer": "GEMMA 3",
+            "fertility": 1.3835002883158332,
+            "pcw": 0.24071019565246543
+        },
+        {
+            "tokenizer": "SarvamAI",
+            "fertility": 1.6230438105966127,
+            "pcw": 0.3049040511727079
+        },
+        {
+            "tokenizer": "GPT OSS",
+            "fertility": 1.4074372074935297,
+            "pcw": 0.29377371900604793
+        },
+        {
+            "tokenizer": "Qwen",
+            "fertility": 1.5087768703651554,
+            "pcw": 0.30966461493073716
+        },
+        {
+            "tokenizer": "Sutra",
+            "fertility": 1.1837443510211745,
+            "pcw": 0.12060988856257794
+        },
+        {
+            "tokenizer": "Custom Tokenizer",
+            "fertility": 1.354118893403602,
+            "pcw": 0.24028107441230506
+        }
+    ],
+    "Telugu": [
+        {
+            "tokenizer": "Llama3",
+            "fertility": 10.542525135032419,
+            "pcw": 0.7661434280383734
+        },
+        {
+            "tokenizer": "Gemma3",
+            "fertility": 2.8697700130137855,
+            "pcw": 0.7239925832939849
+        },
+        {
+            "tokenizer": "Mistral (S)",
+            "fertility": 3.468461724499315,
+            "pcw": 0.7578053920834725
+        },
+        {
+            "tokenizer": "Qwen3",
+            "fertility": 8.724165332657691,
+            "pcw": 0.7645886837650148
+        },
+        {
+            "tokenizer": "Sarvam 1",
+            "fertility": 2.218942543561631,
+            "pcw": 0.5139984567723509
+        },
+        {
+            "tokenizer": "sarvam-m",
+            "fertility": 3.468461724499315,
+            "pcw": 0.7578053920834725
+        },
+        {
+            "tokenizer": "SmolLM2",
+            "fertility": 15.7070516290265,
+            "pcw": 0.7806889244624615
+        },
+        {
+            "tokenizer": "Llama3",
+            "fertility": 10.542525135032419,
+            "pcw": 0.7661434280383734
+        },
+        {
+            "tokenizer": "Telugu-Llama2",
+            "fertility": 15.58125554237542,
+            "pcw": 0.7853416406582903
+        },
+        {
+            "tokenizer": "AYA",
+            "fertility": 10.148414736672386,
+            "pcw": 0.7764047402425401
+        },
+        {
+            "tokenizer": "GEMMA 3",
+            "fertility": 2.8697700130137855,
+            "pcw": 0.7239925832939849
+        },
+        {
+            "tokenizer": "SarvamAI",
+            "fertility": 2.218942543561631,
+            "pcw": 0.5139984567723509
+        },
+        {
+            "tokenizer": "GPT OSS",
+            "fertility": 3.174557473713305,
+            "pcw": 0.7322269696306618
+        },
+        {
+            "tokenizer": "Qwen",
+            "fertility": 8.724165332657691,
+            "pcw": 0.7645886837650148
+        },
+        {
+            "tokenizer": "Sutra",
+            "fertility": 2.370570418398959,
+            "pcw": 0.571074846540982
+        },
+        {
+            "tokenizer": "Custom Tokenizer",
+            "fertility": 2.6619985949718417,
+            "pcw": 0.6977807465075837
+        }
+    ],
+    "Hindi": [
+        {
+            "tokenizer": "Llama3",
+            "fertility": 2.724958702507884,
+            "pcw": 0.792611503228713
+        },
+        {
+            "tokenizer": "Gemma3",
+            "fertility": 1.719740201231416,
+            "pcw": 0.43349226610602193
+        },
+        {
+            "tokenizer": "Mistral (S)",
+            "fertility": 2.356547529659108,
+            "pcw": 0.6366196125544376
+        },
+        {
+            "tokenizer": "Qwen3",
+            "fertility": 4.018283526054963,
+            "pcw": 0.8440081093257246
+        },
+        {
+            "tokenizer": "Sarvam 1",
+            "fertility": 1.4920971617359964,
+            "pcw": 0.22649797266856886
+        },
+        {
+            "tokenizer": "sarvam-m",
+            "fertility": 2.356547529659108,
+            "pcw": 0.6366196125544376
+        },
+        {
+            "tokenizer": "SmolLM2",
+            "fertility": 5.040790659258147,
+            "pcw": 0.8918005706562547
+        },
+        {
+            "tokenizer": "Llama3",
+            "fertility": 2.724958702507884,
+            "pcw": 0.792611503228713
+        },
+        {
+            "tokenizer": "Telugu-Llama2",
+            "fertility": 5.20950968613906,
+            "pcw": 0.8941282474846073
+        },
+        {
+            "tokenizer": "AYA",
+            "fertility": 3.4324598288031236,
+            "pcw": 0.7877496621114282
+        },
+        {
+            "tokenizer": "GEMMA 3",
+            "fertility": 1.719740201231416,
+            "pcw": 0.43349226610602193
+        },
+        {
+            "tokenizer": "SarvamAI",
+            "fertility": 1.4920971617359964,
+            "pcw": 0.22649797266856886
+        },
+        {
+            "tokenizer": "GPT OSS",
+            "fertility": 2.1059843820393453,
+            "pcw": 0.5858612404264905
+        },
+        {
+            "tokenizer": "Qwen",
+            "fertility": 4.018283526054963,
+            "pcw": 0.8440081093257246
+        },
+        {
+            "tokenizer": "Sutra",
+            "fertility": 1.6114281423637182,
+            "pcw": 0.3128848175401712
+        },
+        {
+            "tokenizer": "Custom Tokenizer",
+            "fertility": 1.7097537167742904,
+            "pcw": 0.43283526054963206
+        }
+    ],
+    "Kannada": [
+        {
+            "tokenizer": "Llama3",
+            "fertility": 12.000459889051767,
+            "pcw": 0.807197263660142
+        },
+        {
+            "tokenizer": "Gemma3",
+            "fertility": 3.202644362047656,
+            "pcw": 0.7789255842028111
+        },
+        {
+            "tokenizer": "Mistral (S)",
+            "fertility": 3.6234485930269322,
+            "pcw": 0.796769279411342
+        },
+        {
+            "tokenizer": "Qwen3",
+            "fertility": 8.988359058377167,
+            "pcw": 0.8054036963582536
+        },
+        {
+            "tokenizer": "Sarvam 1",
+            "fertility": 2.1977695380989335,
+            "pcw": 0.5306084907016182
+        },
+        {
+            "tokenizer": "sarvam-m",
+            "fertility": 3.6234485930269322,
+            "pcw": 0.796769279411342
+        },
+        {
+            "tokenizer": "SmolLM2",
+            "fertility": 17.93806444195338,
+            "pcw": 0.8123940099451007
+        },
+        {
+            "tokenizer": "Llama3",
+            "fertility": 12.000459889051767,
+            "pcw": 0.807197263660142
+        },
+        {
+            "tokenizer": "Telugu-Llama2",
+            "fertility": 16.726986864418958,
+            "pcw": 0.813664453450605
+        },
+        {
+            "tokenizer": "AYA",
+            "fertility": 11.405702624241902,
+            "pcw": 0.8101807938834756
+        },
+        {
+            "tokenizer": "GEMMA 3",
+            "fertility": 3.202644362047656,
+            "pcw": 0.7789255842028111
+        },
+        {
+            "tokenizer": "SarvamAI",
+            "fertility": 2.1977695380989335,
+            "pcw": 0.5306084907016182
+        },
+        {
+            "tokenizer": "GPT OSS",
+            "fertility": 3.3068264781121552,
+            "pcw": 0.7800465637664913
+        },
+        {
+            "tokenizer": "Qwen",
+            "fertility": 8.988359058377167,
+            "pcw": 0.8054036963582536
+        },
+        {
+            "tokenizer": "Sutra",
+            "fertility": 2.3501595240148316,
+            "pcw": 0.60432870569975
+        },
+        {
+            "tokenizer": "Custom Tokenizer",
+            "fertility": 3.19260153487971,
+            "pcw": 0.7784541979247507
+        }
+    ],
+    "Malayalam": [
+        {
+            "tokenizer": "Llama3",
+            "fertility": 11.992935977008718,
+            "pcw": 0.7823435650976888
+        },
+        {
+            "tokenizer": "Gemma3",
+            "fertility": 3.2551500953944985,
+            "pcw": 0.7343323592629265
+        },
+        {
+            "tokenizer": "Mistral (S)",
+            "fertility": 4.28842949259787,
+            "pcw": 0.7852295505590842
+        },
+        {
+            "tokenizer": "Qwen3",
+            "fertility": 9.228970946941338,
+            "pcw": 0.7843118313328664
+        },
+        {
+            "tokenizer": "Sarvam 1",
+            "fertility": 2.790385683580071,
+            "pcw": 0.6252928248846813
+        },
+        {
+            "tokenizer": "sarvam-m",
+            "fertility": 4.28842949259787,
+            "pcw": 0.7852295505590842
+        },
+        {
+            "tokenizer": "SmolLM2",
+            "fertility": 15.879404448523196,
+            "pcw": 0.7918588644432101
+        },
+        {
+            "tokenizer": "Llama3",
+            "fertility": 11.992935977008718,
+            "pcw": 0.7823435650976888
+        },
+        {
+            "tokenizer": "Telugu-Llama2",
+            "fertility": 9.112167024899172,
+            "pcw": 0.7925954548747797
+        },
+        {
+            "tokenizer": "AYA",
+            "fertility": 12.892180066172386,
+            "pcw": 0.7872823435650977
+        },
+        {
+            "tokenizer": "GEMMA 3",
+            "fertility": 3.2551500953944985,
+            "pcw": 0.7343323592629265
+        },
+        {
+            "tokenizer": "SarvamAI",
+            "fertility": 2.790385683580071,
+            "pcw": 0.6252928248846813
+        },
+        {
+            "tokenizer": "GPT OSS",
+            "fertility": 3.512956746443838,
+            "pcw": 0.7449223561233608
+        },
+        {
+            "tokenizer": "Qwen",
+            "fertility": 9.228970946941338,
+            "pcw": 0.7843118313328664
+        },
+        {
+            "tokenizer": "Sutra",
+            "fertility": 2.690547491969957,
+            "pcw": 0.6153911174439104
+        },
+        {
+            "tokenizer": "Custom Tokenizer",
+            "fertility": 3.2324606950515613,
+            "pcw": 0.7332938875069432
+        }
+    ],
+    "Marathi": [
+        {
+            "tokenizer": "Llama3",
+            "fertility": 3.4852915168307494,
+            "pcw": 0.7705889288451335
+        },
+        {
+            "tokenizer": "Gemma3",
+            "fertility": 2.265754878264458,
+            "pcw": 0.6611743205800861
+        },
+        {
+            "tokenizer": "Mistral (S)",
+            "fertility": 3.053498791487355,
+            "pcw": 0.7411130106702823
+        },
+        {
+            "tokenizer": "Qwen3",
+            "fertility": 5.159788952425868,
+            "pcw": 0.785739550787007
+        },
+        {
+            "tokenizer": "Sarvam 1",
+            "fertility": 1.7767199198255026,
+            "pcw": 0.3799740611920061
+        },
+        {
+            "tokenizer": "sarvam-m",
+            "fertility": 3.053498791487355,
+            "pcw": 0.7411130106702823
+        },
+        {
+            "tokenizer": "SmolLM2",
+            "fertility": 6.475888698932971,
+            "pcw": 0.7905441254495078
+        },
+        {
+            "tokenizer": "Llama3",
+            "fertility": 3.4852915168307494,
+            "pcw": 0.7705889288451335
+        },
+        {
+            "tokenizer": "Telugu-Llama2",
+            "fertility": 6.435683546542474,
+            "pcw": 0.807139067381949
+        },
+        {
+            "tokenizer": "AYA",
+            "fertility": 4.5546778282143485,
+            "pcw": 0.7688498496728173
+        },
+        {
+            "tokenizer": "GEMMA 3",
+            "fertility": 2.265754878264458,
+            "pcw": 0.6611743205800861
+        },
+        {
+            "tokenizer": "SarvamAI",
+            "fertility": 1.7767199198255026,
+            "pcw": 0.3799740611920061
+        },
+        {
+            "tokenizer": "GPT OSS",
+            "fertility": 2.7339208866356186,
+            "pcw": 0.7148794434946648
+        },
+        {
+            "tokenizer": "Qwen",
+            "fertility": 5.159788952425868,
+            "pcw": 0.785739550787007
+        },
+        {
+            "tokenizer": "Sutra",
+            "fertility": 2.076784766845487,
+            "pcw": 0.49333844249248365
+        },
+        {
+            "tokenizer": "Custom Tokenizer",
+            "fertility": 2.2650769321464366,
+            "pcw": 0.6611448446619113
+        }
+    ],
+    "Punjabi": [
+        {
+            "tokenizer": "Llama3",
+            "fertility": 7.08480495192069,
+            "pcw": 0.8430843580874199
+        },
+        {
+            "tokenizer": "Gemma3",
+            "fertility": 2.849241157875573,
+            "pcw": 0.7408020390261664
+        },
+        {
+            "tokenizer": "Mistral (S)",
+            "fertility": 3.129690008440774,
+            "pcw": 0.7762698399563066
+        },
+        {
+            "tokenizer": "Qwen3",
+            "fertility": 6.390261663990996,
+            "pcw": 0.8467585773158339
+        },
+        {
+            "tokenizer": "Sarvam 1",
+            "fertility": 1.6391486403733802,
+            "pcw": 0.3052912066996574
+        },
+        {
+            "tokenizer": "sarvam-m",
+            "fertility": 3.129690008440774,
+            "pcw": 0.7762698399563066
+        },
+        {
+            "tokenizer": "SmolLM2",
+            "fertility": 7.897833534698201,
+            "pcw": 0.8913291736316844
+        },
+        {
+            "tokenizer": "Llama3",
+            "fertility": 7.08480495192069,
+            "pcw": 0.8430843580874199
+        },
+        {
+            "tokenizer": "Telugu-Llama2",
+            "fertility": 9.730292447989937,
+            "pcw": 0.8922725542443852
+        },
+        {
+            "tokenizer": "AYA",
+            "fertility": 7.126214395657139,
+            "pcw": 0.8449380182386919
+        },
+        {
+            "tokenizer": "GEMMA 3",
+            "fertility": 2.849241157875573,
+            "pcw": 0.7408020390261664
+        },
+        {
+            "tokenizer": "SarvamAI",
+            "fertility": 1.6391486403733802,
+            "pcw": 0.3052912066996574
+        },
+        {
+            "tokenizer": "GPT OSS",
+            "fertility": 2.745221032422502,
+            "pcw": 0.7407523874149716
+        },
+        {
+            "tokenizer": "Qwen",
+            "fertility": 6.390261663990996,
+            "pcw": 0.8467585773158339
+        },
+        {
+            "tokenizer": "Sutra",
+            "fertility": 1.4810744608662552,
+            "pcw": 0.25851938895417154
+        },
+        {
+            "tokenizer": "Custom Tokenizer",
+            "fertility": 2.8344946293507225,
+            "pcw": 0.7404048261366082
+        }
+    ],
+    "Tamil": [
+        {
+            "tokenizer": "Llama3",
+            "fertility": 9.85822640604389,
+            "pcw": 0.7833073510013191
+        },
+        {
+            "tokenizer": "Gemma3",
+            "fertility": 2.7149838110085143,
+            "pcw": 0.7206799376424031
+        },
+        {
+            "tokenizer": "Mistral (S)",
+            "fertility": 3.7283846984050846,
+            "pcw": 0.7929008274373426
+        },
+        {
+            "tokenizer": "Qwen3",
+            "fertility": 7.4993404484950235,
+            "pcw": 0.7907123156253747
+        },
+        {
+            "tokenizer": "Sarvam 1",
+            "fertility": 2.368059719390814,
+            "pcw": 0.5594795539033457
+        },
+        {
+            "tokenizer": "sarvam-m",
+            "fertility": 3.7283846984050846,
+            "pcw": 0.7929008274373426
+        },
+        {
+            "tokenizer": "SmolLM2",
+            "fertility": 11.790742295239237,
+            "pcw": 0.794699604269097
+        },
+        {
+            "tokenizer": "Llama3",
+            "fertility": 9.85822640604389,
+            "pcw": 0.7833073510013191
+        },
+        {
+            "tokenizer": "Telugu-Llama2",
+            "fertility": 8.737678378702482,
+            "pcw": 0.7955390334572491
+        },
+        {
+            "tokenizer": "AYA",
+            "fertility": 7.87966182995563,
+            "pcw": 0.7857656793380501
+        },
+        {
+            "tokenizer": "GEMMA 3",
+            "fertility": 2.7149838110085143,
+            "pcw": 0.7206799376424031
+        },
+        {
+            "tokenizer": "SarvamAI",
+            "fertility": 2.368059719390814,
+            "pcw": 0.5594795539033457
+        },
+        {
+            "tokenizer": "GPT OSS",
+            "fertility": 3.3883559179757765,
+            "pcw": 0.7680777071591318
+        },
+        {
+            "tokenizer": "Qwen",
+            "fertility": 7.4993404484950235,
+            "pcw": 0.7907123156253747
+        },
+        {
+            "tokenizer": "Sutra",
+            "fertility": 2.4484650437702364,
+            "pcw": 0.6020206259743375
+        },
+        {
+            "tokenizer": "Custom Tokenizer",
+            "fertility": 2.6936683055522246,
+            "pcw": 0.7194207938601751
+        }
+    ],
+    "Urdu": [
+        {
+            "tokenizer": "Llama3",
+            "fertility": 2.6930057787785886,
+            "pcw": 0.7627309476654277
+        },
+        {
+            "tokenizer": "Gemma3",
+            "fertility": 1.7918554491440353,
+            "pcw": 0.5113269486421227
+        },
+        {
+            "tokenizer": "Mistral (S)",
+            "fertility": 2.029151631894517,
+            "pcw": 0.650655199544209
+        },
+        {
+            "tokenizer": "Qwen3",
+            "fertility": 2.54384275210939,
+            "pcw": 0.7951924903008764
+        },
+        {
+            "tokenizer": "Sarvam 1",
+            "fertility": 7.6723527496676525,
+            "pcw": 0.9551737703138989
+        },
+        {
+            "tokenizer": "sarvam-m",
+            "fertility": 2.029151631894517,
+            "pcw": 0.650655199544209
+        },
+        {
+            "tokenizer": "SmolLM2",
+            "fertility": 4.42443500908869,
+            "pcw": 0.943182126481999
+        },
+        {
+            "tokenizer": "Llama3",
+            "fertility": 2.6930057787785886,
+            "pcw": 0.7627309476654277
+        },
+        {
+            "tokenizer": "Telugu-Llama2",
+            "fertility": 4.479597927236225,
+            "pcw": 0.9549024661548061
+        },
+        {
+            "tokenizer": "AYA",
+            "fertility": 2.6951287338234895,
+            "pcw": 0.7371198350470712
+        },
+        {
+            "tokenizer": "GEMMA 3",
+            "fertility": 1.7918554491440353,
+            "pcw": 0.5113269486421227
+        },
+        {
+            "tokenizer": "SarvamAI",
+            "fertility": 7.6723527496676525,
+            "pcw": 0.9551737703138989
+        },
+        {
+            "tokenizer": "GPT OSS",
+            "fertility": 1.8736468705065248,
+            "pcw": 0.5555088309503785
+        },
+        {
+            "tokenizer": "Qwen",
+            "fertility": 2.54384275210939,
+            "pcw": 0.7951924903008764
+        },
+        {
+            "tokenizer": "Sutra",
+            "fertility": 1.520347811931957,
+            "pcw": 0.3288409886323557
+        },
+        {
+            "tokenizer": "Custom Tokenizer",
+            "fertility": 1.7849846713150113,
+            "pcw": 0.5108046881358691
+        }
+    ]
+}

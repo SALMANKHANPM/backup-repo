@@ -1,6 +1,7 @@
 import json
+import csv
 import numpy as np
-from tiktoken import encoding_for_model
+from collections import defaultdict
 
 def compute_tokenizer_metrics(tokenizer, word_tokenizer, text):
     """
@@ -23,23 +24,28 @@ def compute_tokenizer_metrics(tokenizer, word_tokenizer, text):
 
 
 tokenizers_models = [
-    ("Llama3", "meta-llama/Llama-3.2-1B"),
-    ("Gemma3", "google/gemma-3-1b-pt"),
-    ("Mistral (S)", "mistralai/Mistral-Small-24B-Instruct-2501"),
-    ("Qwen3", "Qwen/Qwen3-4B"),
-    ("Sarvam 1", "sarvamai/sarvam-1"),
-    ("sarvam-m", "sarvamai/sarvam-m"),
-    ("SmolLM2", "HuggingFaceTB/SmolLM2-135M-Instruct"),     # SmolLM2
-    ("Llama3", "meta-llama/Llama-3.2-3B-Instruct"),        # LLAMA-3
-    ("Telugu-Llama2", "Telugu-LLM-Labs/Telugu-Llama2-7B-v0-Instruct"), # LLama 2 Finetuned for Improving Telugu
-    ("AYA", "CohereForAI/aya-23-8B"),
-    ("GEMMA 3", "google/gemma-3-4b-it"),
-    ("SarvamAI", "sarvamai/sarvam-1"),
-    ("GPT OSS", "openai/gpt-oss-20b"),
-    ("Qwen", "Qwen/Qwen3-4B"),
-    ("Sutra", "TWO/sutra-mlt256-v2"),
-    ("Custom Tokenizer", "salmankhanpm/gemma3-tokenizer-telugu")
+    ("Llama/3.2-1B - 3.2-1B", "meta-llama/Llama-3.2-1B"),
+    ("Gemma/3-1B - 3.1b-pt", "google/gemma-3-1b-pt"),
+    ("Mistral/S-24B - 24B-Instruct-2501", "mistralai/Mistral-Small-24B-Instruct-2501"),
+    ("Qwen/3-4B", "Qwen/Qwen3-4B"),
+    ("SarvamAI/1-2B", "sarvamai/sarvam-1"),
+    ("sarvamAI/M-24B", "sarvamai/sarvam-m"),
+    ("SmolLM/3-3B", "HuggingFaceTB/SmolLM3-3B"),     # SmolLM2
+    ("Telugu-Llama2/7B", "Telugu-LLM-Labs/Telugu-Llama2-7B-v0-Instruct"), # LLama 2 Finetuned for Improving Telugu
+    ("Cohere-Aya/23-8B", "CohereForAI/aya-23-8B"),
+    ("OpenAI/GPT-OSS-20B", "openai/gpt-oss-20b"),
+    ("Sutra/mlt256-v2", "TWO/sutra-mlt256-v2"),
+    ("OLMo/2-1B", "allenai/OLMo-2-0425-1B-Instruct"),
+    ("DeepSeek-Qwen-Distill/1.5B", "deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B"),
+    ("Falcon/H1-1.5B", "tiiuae/Falcon-H1-1.5B-Instruct"),
+    ("LiquidAI/2.5-1.2B", "LiquidAI/LFM2.5-1.2B-Instruct"),
+    ("Granite/4.0-h-1B", "ibm-granite/granite-4.0-h-1b"),
+    ("Custom Tokenizer/gemma3-telugu", "salmankhanpm/gemma3-tokenizer-telugu")
 ]
+
+# models ={
+#     ()
+# }
 
 languages = [
     ("English", "eng_Latn", "en"),
@@ -90,7 +96,18 @@ for tokenizer_name, tokenizer_path in tokenizers_models:
             "pcw": pcw
         })
 
-df = pd.DataFrame(results)
+# df = pd.DataFrame(results)
 
-with open("results.json", "w") as f:
-    json.dump(results, f, indent=4)
+results_by_language = defaultdict(list)
+
+for result in results:
+    results_by_language[result["language"]].append(result)
+
+with open("results_by_language.json", "w") as f:
+    json.dump(results_by_language, f, indent=4)
+
+# with open("results.csv", "w") as f:
+#     writer = csv.writer(f)
+#     writer.writerow(["tokenizer", "Telugu", "Hindi", "Kannada", "Malayalam", "Marathi", "Punjabi", "Tamil", "Urdu"])
+#     for result in results:
+#         writer.writerow([result["tokenizer"], result["language"] == "Telugu", result["fertility"], result["pcw"]])
