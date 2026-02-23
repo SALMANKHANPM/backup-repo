@@ -1,0 +1,32 @@
+diff --git a/sglang/srt/layers/quantization/awq.py b/sglang/srt/layers/quantization/awq.py
+index 0000000..1111111 100644
+--- a/sglang/srt/layers/quantization/awq.py
++++ b/sglang/srt/layers/quantization/awq.py
+@@ -43,11 +43,15 @@ _is_cuda = is_cuda()
+ _is_hip = is_hip()
+ if _is_cuda:
+     from sgl_kernel import (
+         awq_dequantize,
+         awq_marlin_moe_repack,
+         awq_marlin_repack,
+-        fused_marlin_moe,
+     )
++    try:
++        from sgl_kernel import fused_marlin_moe
++    except ImportError:
++        fused_marlin_moe = None  # older sgl_kernel may not export this
+ 
+ 
+ elif _is_hip:
+@@ -764,6 +768,12 @@ class AWQMarlinLinearMethod(FusedMoEMethodBase):
+         topk_weights, topk_ids, router_logits = topk_output
+ 
++        if fused_marlin_moe is None:
++            raise RuntimeError(
++                "AWQ Marlin MoE requires fused_marlin_moe from sgl_kernel. "
++                "Your sgl_kernel version does not export it. "
++                "Upgrade sgl_kernel (pip install -U sgl-kernel) or use a non-MoE AWQ model."
++            )
+         output = fused_marlin_moe(
+             x,
+             layer.w13_qweight,

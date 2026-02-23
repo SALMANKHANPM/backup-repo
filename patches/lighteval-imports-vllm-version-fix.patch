@@ -1,0 +1,14 @@
+diff --git a/lighteval/utils/imports.py b/lighteval/utils/imports.py
+index 0000000..1111111 100644
+--- a/lighteval/utils/imports.py
++++ b/lighteval/utils/imports.py
+@@ -57,6 +57,10 @@ def is_package_available(package: str | Requirement | Extra):
+         # No version constraint → any installed version is OK
+         if not package.specifier:
+             return True
+ 
++        # Allow newer vllm than lighteval's pin (e.g. 0.15.x when pyproject has 0.10.x)
++        if package.name == "vllm" and installed >= Version("0.10.0"):
++            return True
++
+         return installed in package.specifier

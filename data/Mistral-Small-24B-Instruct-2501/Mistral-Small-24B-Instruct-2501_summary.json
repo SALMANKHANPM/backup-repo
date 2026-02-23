@@ -1,0 +1,40 @@
+{
+  "total": 131072,
+  "classified_token_count": 131072,
+  "tokenizer_vocab_size": 131072,
+  "base_vocab_size": 131072,
+  "counts": {
+    "ENGLISH": 85647,
+    "PUNCTUATION": 2839,
+    "NON-LETTER": 24694,
+    "URDU": 9358,
+    "INVALID": 2694,
+    "HINDI": 1541,
+    "SYMBOL": 733,
+    "MALAYALAM": 376,
+    "BENGALI": 819,
+    "KANNADA": 556,
+    "TELUGU": 897,
+    "TAMIL": 525,
+    "PUNJABI": 148,
+    "EMOJI": 64,
+    "GUJARATI": 181
+  },
+  "percentage": {
+    "ENGLISH": 65.34,
+    "PUNCTUATION": 2.17,
+    "NON-LETTER": 18.84,
+    "URDU": 7.14,
+    "INVALID": 2.06,
+    "HINDI": 1.18,
+    "SYMBOL": 0.56,
+    "MALAYALAM": 0.29,
+    "BENGALI": 0.62,
+    "KANNADA": 0.42,
+    "TELUGU": 0.68,
+    "TAMIL": 0.4,
+    "PUNJABI": 0.11,
+    "EMOJI": 0.05,
+    "GUJARATI": 0.14
+  }
+}

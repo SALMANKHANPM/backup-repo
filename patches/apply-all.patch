@@ -1,0 +1,93 @@
+diff --git a/lighteval/utils/imports.py b/lighteval/utils/imports.py
+index 0000000..1111111 100644
+--- a/lighteval/utils/imports.py
++++ b/lighteval/utils/imports.py
+@@ -57,6 +57,10 @@ def is_package_available(package: str | Requirement | Extra):
+         # No version constraint → any installed version is OK
+         if not package.specifier:
+             return True
+ 
++        # Allow newer vllm than lighteval's pin (e.g. 0.15.x when pyproject has 0.10.x)
++        if package.name == "vllm" and installed >= Version("0.10.0"):
++            return True
++
+         return installed in package.specifier
+ 
+diff --git a/lighteval/main_vllm.py b/lighteval/main_vllm.py
+index 0000000..1111111 100644
+--- a/lighteval/main_vllm.py
++++ b/lighteval/main_vllm.py
+@@ -28,6 +28,7 @@ from lighteval.cli_args import (
+     job_id,
+     load_responses_from_details_date_id,
+     max_samples,
++    load_tasks_multilingual,
+     model_args,
+     num_fewshot_seeds,
+     output_dir,
+@@ -55,6 +56,7 @@ def vllm(
+     cot_prompt: Annotated[
+         Optional[str], Option(help="Use chain of thought prompt for evaluation.", rich_help_panel=HELP_PANEL_NAME_4)
+     ] = None,
++    load_tasks_multilingual: load_tasks_multilingual.type = load_tasks_multilingual.default,
+     dataset_loading_processes: dataset_loading_processes.type = dataset_loading_processes.default,
+     custom_tasks: custom_tasks.type = custom_tasks.default,
+     num_fewshot_seeds: num_fewshot_seeds.type = num_fewshot_seeds.default,
+@@ -100,6 +102,7 @@ def vllm(
+     pipeline_params = PipelineParameters(
+         launcher_type=ParallelismManager.VLLM,
+         job_id=job_id,
++        load_tasks_multilingual=load_tasks_multilingual,
+         dataset_loading_processes=dataset_loading_processes,
+         custom_tasks_directory=custom_tasks,
+         num_fewshot_seeds=num_fewshot_seeds,
+diff --git a/vllm/transformers_utils/tokenizer.py b/vllm/transformers_utils/tokenizer.py
+index 0000000..1111111 100644
+--- a/vllm/transformers_utils/tokenizer.py
++++ b/vllm/transformers_utils/tokenizer.py
+@@ -96,8 +96,10 @@ def get_cached_tokenizer(tokenizer: AnyTokenizer) -> AnyTokenizer:
+ 
+     tokenizer_all_special_ids = tokenizer.all_special_ids
+     tokenizer_all_special_tokens = tokenizer.all_special_tokens
+-    tokenizer_all_special_tokens_extended = (
+-        tokenizer.all_special_tokens_extended)
++    tokenizer_all_special_tokens_extended = getattr(
++        tokenizer,
++        "all_special_tokens_extended",
++        tokenizer_all_special_tokens,
++    )
+     tokenizer_vocab = tokenizer.get_vocab()
+     tokenizer_len = len(tokenizer)
+ 
+diff --git a/sglang/srt/layers/quantization/awq.py b/sglang/srt/layers/quantization/awq.py
+index 0000000..1111111 100644
+--- a/sglang/srt/layers/quantization/awq.py
++++ b/sglang/srt/layers/quantization/awq.py
+@@ -43,11 +43,15 @@ _is_cuda = is_cuda()
+ _is_hip = is_hip()
+ if _is_cuda:
+     from sgl_kernel import (
+         awq_dequantize,
+         awq_marlin_moe_repack,
+         awq_marlin_repack,
+-        fused_marlin_moe,
+     )
++    try:
++        from sgl_kernel import fused_marlin_moe
++    except ImportError:
++        fused_marlin_moe = None  # older sgl_kernel may not export this
+ 
+ 
+ elif _is_hip:
+@@ -764,6 +768,12 @@ class AWQMarlinLinearMethod(FusedMoEMethodBase):
+         topk_weights, topk_ids, router_logits = topk_output
+ 
++        if fused_marlin_moe is None:
++            raise RuntimeError(
++                "AWQ Marlin MoE requires fused_marlin_moe from sgl_kernel. "
++                "Your sgl_kernel version does not export it. "
++                "Upgrade sgl_kernel (pip install -U sgl-kernel) or use a non-MoE AWQ model."
++            )
+         output = fused_marlin_moe(
+             x,
+             layer.w13_qweight,
